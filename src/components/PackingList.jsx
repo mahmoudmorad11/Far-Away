@@ -11,6 +11,7 @@ const PackingList = ({ items, onItemDelete, onToggleItem }) => {
     sortedItems = items
       .slice()
       .sort((a, b) => a.description.localeCompare(b.description));
+
   if (sortBy === "packed")
     sortedItems = items
       .slice()
